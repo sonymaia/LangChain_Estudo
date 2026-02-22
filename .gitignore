@@ -1,0 +1,26 @@
+# secrets
+.env
+*.env
+
+# python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# virtual env
+venv/
+.venv/
+env/
+
+# jupyter
+.ipynb_checkpoints
+
+# vscode
+.vscode/
+
+# logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
